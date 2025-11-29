@@ -1,0 +1,18 @@
+---
+const response = await fetch("http://localhost:8000/run");
+const data = await response.json();
+---
+
+<html>
+  <head>
+    <title>Frontend Astro + Python</title>
+  </head>
+
+  <body style="font-family: sans-serif; padding: 40px; text-align: center; background:#0a1f99; color:white;">
+    <h1 >Salida del script Python:</h1>
+
+    <pre style="background:#000000; font-size: 3rem; color:rgb(247, 252, 0); padding:20px; border-radius:10px;">
+      {data.output}
+    </pre>
+  </body>
+</html>
